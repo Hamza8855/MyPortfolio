@@ -167,43 +167,43 @@ function App() {
     },
   ];
 
-  const githubProjects = [
-    {
-      title: 'Developer Portfolio',
-      description:
-        'Single-page MERN portfolio built with React and Tailwind CSS, featuring section tracking, background email contact, and adaptable project views.',
-      tech: 'React • Tailwind CSS • Vite',
-      repoUrl: `${githubUrl}/portfolio`,
-    },
-    {
-      title: 'E-Commerce Store',
-      description:
-        'Full-stack storefront with catalog filtering, cart state persistence, and Express/MongoDB endpoints tested in Postman.',
-      tech: 'MongoDB • Express • React • Node',
-      repoUrl: `${githubUrl}/ecommerce-store`,
-    },
-    {
-      title: 'Task Manager App',
-      description:
-        'Coursework and sprint tracker supporting task creation, filtering, completion states, and local storage persistence.',
-      tech: 'JavaScript • React • LocalStorage',
-      repoUrl: `${githubUrl}/task-manager`,
-    },
-    {
-      title: 'Containerized API Service',
-      description:
-        'Node.js and Express service packaged with Docker for consistent local development and environment-isolated builds.',
-      tech: 'Node.js • Express • Docker',
-      repoUrl: `${githubUrl}/dockerized-api`,
-    },
-    {
-      title: 'Notes Workspace',
-      description:
-        'Lightweight note-taking interface with tag filtering, responsive drawers, and clean focus transitions.',
-      tech: 'React • REST API • Tailwind CSS',
-      repoUrl: `${githubUrl}/notes-workspace`,
-    },
-  ];
+const githubProjects = [
+  {
+    title: 'Developer Portfolio',
+    description:
+      'Single-page MERN portfolio built with React and Tailwind CSS, featuring section tracking, background email contact, and adaptable project views.',
+    tech: 'React • Tailwind CSS • Vite',
+    repoUrl: 'https://github.com/Hamza8855',
+  },
+  {
+    title: 'E-Commerce Store',
+    description:
+      'Full-stack storefront with catalog filtering, cart state persistence, and Express/MongoDB endpoints tested in Postman.',
+    tech: 'MongoDB • Express • React • Node',
+    repoUrl: 'https://github.com/Hamza8855',
+  },
+  {
+    title: 'Task Manager App',
+    description:
+      'Coursework and sprint tracker supporting task creation, filtering, completion states, and local storage persistence.',
+    tech: 'JavaScript • React • LocalStorage',
+    repoUrl: 'https://github.com/Hamza8855',
+  },
+  {
+    title: 'Containerized API Service',
+    description:
+      'Node.js and Express service packaged with Docker for consistent local development and environment-isolated builds.',
+    tech: 'Node.js • Express • Docker',
+    repoUrl: 'https://github.com/Hamza8855',
+  },
+  {
+    title: 'Notes Workspace',
+    description:
+      'Lightweight note-taking interface with tag filtering, responsive drawers, and clean focus transitions.',
+    tech: 'React • REST API • Tailwind CSS',
+    repoUrl: 'https://github.com/Hamza8855',
+  },
+];
 
   const totalPages = Math.max(1, Math.ceil(githubProjects.length / projectsPerPage));
   const safePage = Math.min(currentPage, totalPages);
